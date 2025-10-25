@@ -245,24 +245,13 @@ If you’re starting an incubated project under JedianeOS, open a template issue
 
 ## Contact & social
 
-* **Email:** [info@josc.org](mailto:info@josc.org)
+* **Email:** [fathalrhman@jedianeos.org](mailto:fathalrhman@jedianeos.org)
 * **Discord:** (see `docs/COMMUNICATION.md`)
 * **Twitter / X:** `@JedianeOS`
 * **LinkedIn:** Jediane Open Source Community
 * **Website:** [https://jediane.org](https://jedianeos.org)
 
 ---
-
-## Quick badges / social snippets
-
-```
-![GitHub Org](https://img.shields.io/badge/Org-JedianeOS-blue)
-![Issues](https://img.shields.io/github/issues/JedianeOS/jediane-website)
-![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)
-```
-
----
-
 ## Final note — simple and bold
 
 JedianeOS is more than code. It’s a **pathway** for Sudanese talent to learn, contribute, and lead open source efforts that matter locally and globally. If you believe in building skills, sharing knowledge, and shipping software that helps communities — welcome. Let’s build something that lasts.
